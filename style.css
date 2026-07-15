@@ -1,0 +1,63 @@
+/* style.css - Ang Visual Soul ng ating App */
+
+/* Custom Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #080a11;
+    color: #ffffff;
+    margin: 0;
+    padding: 20px;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Glassmorphism Cards */
+.pro-card {
+    background: rgba(17, 24, 39, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: all 0.3s ease;
+    border-radius: 16px;
+    padding: 20px;
+}
+
+.pro-card:hover {
+    border-color: rgba(245, 158, 11, 0.4);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px -10px rgba(245, 158, 11, 0.2);
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #080a11;
+}
+::-webkit-scrollbar-thumb {
+    background: #374151;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #4b5563;
+}
+
+/* Utility Classes para sa UI components */
+.bg-brand {
+    background-color: #f59e0b; /* Amber/Gold theme */
+}
+
+.text-brand {
+    color: #f59e0b;
+}
+
+/* Mobile Responsive Adjustments */
+@media (max-width: 640px) {
+    body {
+        padding: 10px;
+    }
+    .pro-card {
+        padding: 15px;
+    }
+}
